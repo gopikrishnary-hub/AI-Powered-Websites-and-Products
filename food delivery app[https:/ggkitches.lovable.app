@@ -1,1 +1,0 @@
-https://ggkitches.lovable.app
