@@ -1,6 +1,7 @@
 # AI-Powered-Websites-and-Products[Website-https://rajasautohub.bolt.host]
 AI-assisted MVP web app for Raja's Auto Hub, Karaikudi — two-wheeler spare parts store (including TVS 50 &amp; Super XL) with 20-min local &amp; 24-hr regional delivery.
-# 📱 Raja's Auto Hub – Mobile App[Uploading [Mobile-app] qrcode.png…]
+# 📱 Raja's Auto Hub – Mobile App[<img width="120" height="120" alt="Mobile-app  qrcode" src="https://github.com/user-attachments/assets/4be5071b-c057-4116-adfa-e23f8484d296" />]
+
 
 
 A mobile-first app for **Raja's Auto Hub** in **Karaikudi, Tamil Nadu**, built to help bike owners and mechanics quickly order genuine two-wheeler spare parts—including classic mopeds like **TVS 50** and **Super XL**.
