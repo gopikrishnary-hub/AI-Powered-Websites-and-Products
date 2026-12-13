@@ -23,7 +23,7 @@ A fast, mobile-first online store built for **Raja's Auto Hub** in **Karaikudi, 
 * Tailwind CSS
 * Lucide Icons
 
-## --------------------------------XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX----------------------------------------
+## ----------------------xxxxxxxxxxxx--------------------
 
 # 📱 Raja's Auto Hub – Two-Wheeler Spare Parts Mobile App[<img width="120" height="120" alt="Mobile-app  qrcode" src="https://github.com/user-attachments/assets/2699dc48-062a-469c-878d-ad7d7f2f8a1d" />]
 
