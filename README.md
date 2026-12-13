@@ -1,5 +1,33 @@
-# AI-Powered-Websites-and-Products[Website-https://rajasautohub.bolt.host]
-AI-assisted MVP web app for Raja's Auto Hub, Karaikudi — two-wheeler spare parts store (including TVS 50 &amp; Super XL) with 20-min local &amp; 24-hr regional delivery.
+# 🏍️ Raja's Auto Hub – Two-Wheeler Spare Parts & Express Delivery Website
+
+🌐 **Live Website:** [Raja's Auto Hub]Website-https://rajasautohub.bolt.host]
+
+A fast, mobile-first online store built for **Raja's Auto Hub** in **Karaikudi, Tamil Nadu**, offering genuine two-wheeler spare parts—including classic mopeds like **TVS 50** and **Super XL**.
+
+> 🤖 *Built by me using AI-assisted rapid prototyping (Prompt Engineering + React/Vite) to launch the MVP website for Raja's Auto Hub.*
+
+## 🚚 Delivery Promise
+* **20 Minutes (Free):** Across Karaikudi
+* **24 Hours (₹40):** Across Sivaganga, Devakottai, and Pudukkottai
+
+## ✨ Key Features
+* **Bike-Model Finder:** Search parts by bike brand, model, or vintage moped category.
+* **Product Catalog:** Browse fast-moving spare parts with live stock counts and INR (`₹`) pricing.
+* **Cart & Checkout:** Pincode delivery check, **UPI** / **Cash on Delivery (COD)** options, and one-tap **WhatsApp** order confirmation.
+* **Order Tracking:** Customers can track delivery status live using their Order ID or mobile number.
+* **Admin Dashboard:** Manage orders, assign delivery riders, update stock (`+/-`), and send WhatsApp status updates.
+* **Google Maps:** Built-in shop location for easy store discovery in Karaikudi.
+
+## 🛠️ Built With
+* React + TypeScript
+* Tailwind CSS
+* Lucide Icons
+
+## ▶️ How to Run Locally
+
+```bash
+npm install
+npm run dev
 # 📱 Raja's Auto Hub – Mobile App[<img width="120" height="120" alt="Mobile-app  qrcode" src="https://github.com/user-attachments/assets/4be5071b-c057-4116-adfa-e23f8484d296" />]
 
 
